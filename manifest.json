@@ -8,7 +8,7 @@
     },
     {
       "name": "Demo_Panel",
-      "version": "2026-12-17-demo",
+      "version": "2026-12-17-demo2",
       "panel": "models/Demo_Panel/panel.stl.gz.b64",
       "text": "models/Demo_Panel/text.stl.gz.b64"
     }
