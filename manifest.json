@@ -5,6 +5,12 @@
       "version": "2026-12-17",
       "panel": "models/Cover_T210/panel.stl.gz.b64",
       "text": "models/Cover_T210/text.stl.gz.b64"
+    },
+    {
+      "name": "Demo_Panel",
+      "version": "2026-12-17-demo",
+      "panel": "models/Demo_Panel/panel.stl.gz.b64",
+      "text": "models/Demo_Panel/text.stl.gz.b64"
     }
   ]
 }
