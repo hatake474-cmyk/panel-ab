@@ -2,7 +2,7 @@
   "models": [
     {
       "name": "Cover_T210",
-      "version": "2026-12-17",
+      "version": "2026-12-18",
       "panel": "models/Cover_T210/panel.stl.gz.b64",
       "text": "models/Cover_T210/text.stl.gz.b64"
     }
