@@ -1,10 +1,10 @@
 {
   "models": [
     {
-      "name": "Cover_T210",
-      "version": "2026-12-18",
-      "panel": "models/Cover_T210/panel.stl.gz.b64",
-      "text": "models/Cover_T210/text.stl.gz.b64"
+      "name": "solder uap",
+      "version": "2026-12-19",
+      "panel": "models/Solder_Uap/panel.stl.gz.b64",
+      "text": "models/Solder_Uap/text.stl.gz.b64"
     }
   ]
 }
